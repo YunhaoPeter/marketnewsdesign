@@ -1,0 +1,15 @@
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+frontend/tsconfig.app.tsbuildinfo
+frontend/tsconfig.node.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+runtime/app.db
+runtime/app.db-shm
+runtime/app.db-wal
+runtime/*.log
+.DS_Store

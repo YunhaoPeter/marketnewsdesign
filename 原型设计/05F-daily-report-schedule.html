@@ -1,0 +1,1109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+      tailwind = { config: { corePlugins: { preflight: false } } };
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter%3Awght%40100..900&family=Noto+Sans+SC%3Awght%40100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      *, ::before, ::after {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body style="background-color: #f3f6f8">
+    <div
+      data-pencil-name="V4 05F 配置定时任务"
+      class="box-border w-[1440px] h-[1000px] flex flex-col gap-0 justify-start items-start bg-[#f3f6f8] overflow-hidden relative"
+    >
+      <div
+        class="box-border w-full h-[46px] shrink-0 flex flex-row gap-0 justify-start items-start relative [z-index:0]"
+      >
+        <div
+          data-pencil-name="header"
+          class="box-border w-[1440px] shrink-0 h-[46px] bg-[#102636] [border-width:0px_0px_1px_0px] [border-style:solid] [border-color:#ffffff14] relative"
+        >
+          <div
+            data-pencil-name="div"
+            class="box-border w-fit h-[45px] absolute left-0 top-0 flex flex-row gap-[9px] p-[0px_15px_0px_14px] justify-start items-center [border-width:0px_1px_0px_0px] [border-style:solid] [border-color:#ffffff17] [z-index:0]"
+          >
+            <div
+              data-pencil-name="YJ"
+              class="box-border w-[18.83px] shrink-0 h-[25px] flex flex-col gap-0 justify-center items-center bg-[#d9ece9] rounded-[5px]"
+            >
+              <div
+                class="text-[9px]/[13px] box-border text-[#0b1e2a] font-['Noto_Sans_SC',system-ui,sans-serif] font-extrabold text-left [white-space:nowrap]"
+              >
+                YJ
+              </div>
+            </div>
+            <div
+              data-pencil-name="Dynamics 365 / 市场情报 Demo"
+              class="text-[11px]/[16px] box-border text-[#dce8ec] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            >
+              Dynamics 365 / 市场情报 Demo
+            </div>
+          </div>
+          <div
+            data-pencil-name="div"
+            class="box-border w-[440px] h-[29px] absolute left-[234px] top-[8px] flex flex-row gap-[7px] p-[1px_10px] justify-start items-center bg-[#ffffff12] [border:1px_solid_#ffffff14] rounded-[5px] [z-index:1]"
+          >
+            <div
+              data-pencil-name="svg"
+              class="box-border w-[15px] shrink-0 h-[15px] overflow-hidden relative"
+            >
+              <div
+                class="box-border w-[10px] h-[10px] absolute left-[1.875px] top-[1.875px] [outline:1.25px_solid_#A7BAC4] [outline-offset:-0.625px] rounded-[50%] [z-index:0]"
+              ></div>
+              <svg
+                viewBox="0 0 2.688 2.688"
+                preserveAspectRatio="none"
+                xmlns="http://www.w3.org/2000/svg"
+                class="box-border w-[2.688px] h-[2.688px] absolute left-[10.438px] top-[10.438px] overflow-visible [z-index:1]"
+              >
+                <path
+                  d="M2.246 3.129l-2.688-2.687q-.088-.088-.135-.203-.048-.115-.048-.239 0-.124 .048-.239 .047-.115 .135-.203 .088-.088 .203-.135 .115-.048 .239-.048 .124 0 .239 .048 .115 .047 .203 .135l2.687 2.688q.088 .087 .136 .202 .047 .115 .047 .239 0 .125-.047 .24-.048 .115-.136 .202-.087 .088-.202 .136-.115 .047-.239 .047-.125 0-.24-.047-.115-.048-.202-.136z"
+                  fill="#a7bac4"
+                />
+              </svg>
+            </div>
+            <div
+              data-pencil-name="搜索资讯、企业、政策"
+              class="text-[10px]/[15px] box-border text-[#a7bac4] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            >
+              搜索资讯、企业、政策
+            </div>
+            <div
+              data-pencil-name="⌘ K"
+              class="box-border w-[30px] shrink-0 h-[19px] flex flex-col gap-0 p-[2px_5px] justify-center items-start bg-[#ffffff0f] [border:1px_solid_#ffffff17] rounded-[3px]"
+            >
+              <div
+                class="text-[9px]/[9px] box-border text-[#8ca3ad] font-[Inter,system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                ⌘ K
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="div"
+            class="box-border w-[692px] h-fit absolute left-[734px] top-[8px] flex flex-row gap-[14px] justify-end items-center [z-index:2]"
+          >
+            <div
+              data-pencil-name="span"
+              class="box-border w-[47px] shrink-0 h-[13px] flex flex-row gap-[5px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="i"
+                class="box-border w-[6px] shrink-0 h-[6px] [box-shadow:0px_0px_3px_#70c6a61f] bg-[#70c6a6] rounded-[50%]"
+              ></div>
+              <div
+                data-pencil-name="本地服务"
+                class="text-[9px]/[normal] box-border text-[#9fb5bf] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                本地服务
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-fit shrink-0 h-[29px] flex flex-row gap-[6px] p-[1px_10px] justify-start items-center bg-[#ffffff0f] [border:1px_solid_#ffffff17] rounded-[4px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[15px] shrink-0 h-[15px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 11.272 12.5"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[11.272px] h-[12.5px] absolute left-[1.864px] top-[1.25px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M5.774 .625h-.275q-.259 0-.442 .183-.183 .183-.183 .442v.113q-.001 .502-.252 .937-.251 .434-.686 .685l-.267 .155q-.437 .252-.939 .252-.502 0-.938-.251l.313-.541-.294 .551-.094-.05q-.002-.001-.005-.002-.002-.001-.004-.002-.002-.002-.005-.003-.002-.001-.004-.003-.224-.129-.474-.062-.25 .067-.379 .291l-.138 .237q-.128 .223-.062 .473 .067 .25 .291 .379 .004 .003 .008 .005 .005 .003 .009 .005 .004 .003 .008 .006 .004 .002 .008 .005l.094 .062-.347 .52 .313-.541q.432 .25 .683 .682 .251 .431 .254 .931v.322q.002 .502-.249 .939-.251 .438-.688 .69l-.085 .051q-.232 .134-.299 .384-.066 .25 .063 .474l.137 .237q.129 .223 .379 .29 .25 .067 .474-.062 .002-.002 .004-.003 .003-.001 .005-.003 .002-.001 .004-.002 .003-.001 .005-.002l.094-.05 .294 .551-.313-.541q.436-.251 .938-.251 .502 0 .937 .251l.271 .157q.433 .25 .684 .684 .251 .435 .252 .937v.113q0 .259 .183 .442 .183 .183 .442 .183h.275q.259 0 .442-.183 .183-.183 .183-.442v-.113q0-.502 .251-.937 .252-.434 .686-.685l.267-.155q.437-.252 .939-.252 .503 0 .938 .251l-.313 .541 .295-.551 .093 .05q.003 .001 .005 .002 .002 .001 .004 .002 .003 .002 .005 .003 .002 .001 .004 .003 .224 .129 .474 .062 .25-.067 .38-.291l.134-.237q.132-.229 .065-.479-.067-.25-.291-.379l.314-.541-.294 .551-.094-.05q-.002-.001-.005-.002-.002-.002-.004-.003-.003-.001-.005-.002-.002-.002-.005-.003-.436-.252-.688-.69-.251-.437-.249-.941v-.31q-.002-.502 .249-.939 .252-.438 .688-.69l.085-.051q.232-.134 .299-.384 .067-.25-.062-.474l-.137-.237q-.13-.223-.38-.29-.25-.067-.474 .062-.002 .002-.004 .003-.002 .001-.005 .003-.002 .001-.004 .002-.002 .001-.005 .002l-.093 .05-.295-.551 .313 .541q-.435 .251-.938 .251-.502 0-.937-.251l-.27-.157q-.433-.25-.685-.684-.251-.435-.251-.937v-.113q0-.259-.183-.442-.183-.183-.442-.183-.125 0-.239-.048-.115-.047-.203-.135-.088-.088-.136-.203-.047-.115-.047-.239 0-.124 .047-.239 .048-.115 .136-.203 .088-.088 .203-.135 .114-.048 .239-.048 .381 0 .73 .148 .336 .142 .596 .401 .259 .259 .401 .596 .148 .349 .148 .73v.112q0 .167 .084 .312 .083 .145 .23 .229l.267 .156q.145 .083 .312 .083 .168 0 .313-.083 .002-.002 .005-.003 .002-.001 .004-.002 .002-.002 .005-.003 .002-.001 .004-.002l.094-.05 .294 .551-.312-.541q.33-.191 .705-.237 .362-.045 .716 .049 .354 .095 .645 .315 .303 .228 .493 .557l.138 .238q.19 .33 .237 .706 .045 .362-.049 .716-.095 .353-.315 .645-.228 .302-.549 .488l-.103 .062q-.145 .084-.229 .229-.084 .146-.083 .317v.315q-.001 .168 .083 .314 .084 .145 .229 .229l-.312 .542 .294-.552 .094 .05q.002 .002 .005 .003 .002 .001 .004 .003 .003 .001 .005 .002 .003 .002 .005 .003 .329 .191 .557 .493 .22 .291 .315 .645 .094 .354 .049 .716-.047 .376-.234 .7l-.141 .25q-.19 .329-.493 .557-.291 .22-.645 .315-.354 .094-.716 .049-.375-.046-.705-.237l.312-.541-.294 .551-.094-.05q-.002-.001-.004-.002-.003-.001-.005-.003-.002-.001-.004-.002-.003-.001-.005-.003-.145-.083-.313-.083-.167 0-.31 .082l-.271 .158q-.145 .083-.228 .228-.084 .145-.084 .311v.113q0 .381-.148 .73-.142 .337-.401 .596-.26 .259-.596 .401-.349 .148-.73 .148h-.275q-.381 0-.73-.148-.337-.142-.596-.401-.259-.259-.402-.596-.147-.349-.147-.73v-.112q0-.167-.084-.312-.084-.145-.23-.229l-.268-.156q-.145-.083-.312-.083-.168 0-.313 .083-.002 .002-.004 .003-.002 .001-.005 .002-.002 .002-.004 .003-.003 .001-.005 .002l-.094 .05-.294-.551 .312 .541q-.329 .191-.705 .237-.362 .045-.716-.049-.353-.095-.645-.315-.302-.228-.493-.557l-.138-.238q-.19-.33-.237-.706-.045-.362 .05-.716 .094-.353 .314-.645 .228-.302 .549-.488l.103-.062q.146-.084 .229-.229 .084-.146 .083-.317v-.315q-.001-.166-.084-.31-.084-.144-.228-.227-.004-.003-.009-.005-.004-.003-.008-.006-.005-.002-.009-.005-.004-.003-.008-.005l-.094-.063 .347-.52-.314 .541q-.329-.191-.557-.493-.22-.292-.314-.645-.095-.354-.05-.716 .047-.376 .238-.706l.137-.238q.191-.329 .493-.557 .292-.22 .645-.315 .354-.094 .716-.049 .376 .046 .705 .237l-.312 .541 .294-.551 .094 .05q.002 .001 .005 .002 .002 .001 .004 .003 .003 .001 .005 .002 .002 .001 .004 .003 .145 .083 .313 .083 .167 0 .311-.082l.27-.158q.145-.083 .229-.228 .084-.145 .084-.311v-.113q0-.381 .147-.73 .143-.337 .402-.596 .259-.259 .596-.401 .349-.148 .73-.148h.275q.124 0 .239 .048 .115 .047 .203 .135 .088 .088 .135 .203 .048 .115 .048 .239 0 .124-.048 .239-.047 .115-.135 .203-.088 .088-.203 .135-.115 .048-.239 .048z"
+                    fill="#c9dce2"
+                  />
+                </svg>
+                <div
+                  class="box-border w-[3.75px] h-[3.75px] absolute left-[5.625px] top-[5.625px] [outline:1.25px_solid_#C9DCE2] [outline-offset:-0.625px] rounded-[50%] [z-index:1]"
+                ></div>
+              </div>
+              <div
+                data-pencil-name="系统后台"
+                class="text-[9px]/[13px] box-border text-[#c9dce2] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-center [white-space:nowrap]"
+              >
+                系统后台
+              </div>
+            </div>
+            <div
+              data-pencil-name="div"
+              class="box-border w-fit shrink-0 h-fit flex flex-row gap-[7px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="系"
+                class="box-border w-[25px] shrink-0 h-[25px] flex flex-col gap-0 justify-center items-center bg-[#b7d9d4] rounded-[50px]"
+              >
+                <div
+                  class="text-[10px]/[15px] box-border text-[#163746] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+                >
+                  系
+                </div>
+              </div>
+              <div
+                data-pencil-name="span"
+                class="box-border w-fit shrink-0 h-fit flex flex-col gap-0 justify-start items-start"
+              >
+                <div
+                  data-pencil-name="系统管理员"
+                  class="text-[10px]/[15px] box-border text-[#eaf1f2] font-['Noto_Sans_SC',system-ui,sans-serif] font-medium text-left [white-space:nowrap]"
+                >
+                  系统管理员
+                </div>
+                <div
+                  data-pencil-name="管理员"
+                  class="text-[8px]/[12px] box-border text-[#8da8b3] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  管理员
+                </div>
+              </div>
+              <div
+                data-pencil-name="button"
+                class="box-border w-[27px] shrink-0 h-[27px] flex flex-row gap-0 justify-center items-center rounded-[4px]"
+              >
+                <div
+                  data-pencil-name="svg"
+                  class="box-border w-[16px] shrink-0 h-[16px] overflow-hidden relative"
+                >
+                  <svg
+                    viewBox="0 0 4 12"
+                    preserveAspectRatio="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[4px] h-[12px] absolute left-[2px] top-[2px] overflow-visible [z-index:0]"
+                  >
+                    <path
+                      d="M4 12.667h-2.667q-.406 0-.778-.158-.359-.152-.636-.428-.276-.277-.428-.636-.158-.372-.158-.778v-9.334q0-.406 .158-.778 .152-.359 .428-.636 .277-.276 .636-.428 .372-.158 .778-.158h2.667q.133 0 .255 .051 .123 .051 .216 .145 .094 .093 .145 .216 .051 .122 .051 .255 0 .133-.051 .255-.051 .123-.145 .216-.093 .094-.216 .145-.122 .051-.255 .051h-2.667q-.276 0-.471 .195-.195 .195-.195 .471v9.334q0 .276 .195 .471 .195 .195 .471 .195h2.667q.133 0 .255 .051 .123 .051 .216 .145 .094 .093 .145 .216 .051 .122 .051 .255 0 .133-.051 .255-.051 .123-.145 .216-.093 .094-.216 .145-.122 .051-.255 .051z"
+                      fill="#9db1bb"
+                    />
+                  </svg>
+                  <svg
+                    viewBox="0 0 3.333 6.667"
+                    preserveAspectRatio="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[3.333px] h-[6.667px] absolute left-[10.667px] top-[4.667px] overflow-visible [z-index:1]"
+                  >
+                    <path
+                      d="M-.471 6.195l3.333-3.333 .471 .471-.471 .472-3.333-3.334q-.094-.093-.145-.216-.051-.122-.051-.255 0-.133 .051-.255 .051-.123 .145-.216 .093-.094 .216-.145 .122-.051 .255-.051 .133 0 .255 .051 .123 .051 .216 .145l3.334 3.333q.094 .094 .144 .216 .051 .123 .051 .255 0 .133-.051 .255-.05 .123-.144 .217l-3.334 3.333q-.093 .094-.216 .145-.122 .05-.255 .05-.133 0-.255-.05-.123-.051-.216-.145-.094-.094-.145-.216-.051-.123-.051-.255 0-.133 .051-.255 .051-.123 .145-.217z"
+                      fill="#9db1bb"
+                    />
+                  </svg>
+                  <svg
+                    viewBox="0 0 8 1"
+                    preserveAspectRatio="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[8px] h-[1px] absolute left-[6px] top-[8px] overflow-visible [z-index:2]"
+                  >
+                    <path
+                      d="M8 .667h-8q-.133 0-.255-.051-.123-.051-.216-.145-.094-.093-.145-.216-.051-.122-.051-.255 0-.133 .051-.255 .051-.123 .145-.216 .093-.094 .216-.145 .122-.051 .255-.051h8q.133 0 .255 .051 .123 .051 .216 .145 .094 .093 .145 .216 .051 .122 .051 .255 0 .133-.051 .255-.051 .123-.145 .216-.093 .094-.216 .145-.122 .051-.255 .051z"
+                      fill="#9db1bb"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="box-border w-full h-[954px] shrink-0 flex flex-row gap-0 justify-start items-start relative [z-index:1]"
+      >
+        <div
+          data-pencil-name="aside"
+          class="box-border w-[214px] shrink-0 h-[954px] bg-[#ffffff] [border-width:0px_1px_0px_0px] [border-style:solid] [border-color:#dce5e9] relative"
+        >
+          <div
+            data-pencil-name="div"
+            class="box-border w-[189px] h-[50px] absolute left-[12px] top-[17px] [z-index:0]"
+          >
+            <div
+              data-pencil-name="远见"
+              class="text-[22px]/[32px] box-border absolute left-[8px] top-0 text-[#183847] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [white-space:nowrap] [z-index:0]"
+            >
+              远见
+            </div>
+            <div
+              data-pencil-name="海外市场研究"
+              class="text-[9px]/[13px] box-border absolute left-[60px] top-[15px] text-[#8097a4] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap] [z-index:1]"
+            >
+              海外市场研究
+            </div>
+          </div>
+          <div
+            data-pencil-name="nav"
+            class="box-border w-[189px] h-fit absolute left-[12px] top-[67px] flex flex-col gap-[3px] justify-start items-start [z-index:1]"
+          >
+            <div
+              data-pencil-name="工作区"
+              class="box-border w-full h-fit shrink-0 flex flex-col gap-0 p-[0px_9px_7px_9px] justify-center items-start"
+            >
+              <div
+                class="text-[9px]/[13px] box-border text-[#8097a4] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold tracking-[0.72px] text-left [white-space:nowrap]"
+              >
+                工作区
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 4.25 6.375"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[4.25px] h-[6.375px] absolute left-[6.375px] top-[8.5px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M3.542 6.375v-5.667q0 0 0 0h-2.834q0 0 0 0v5.667q0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271v-5.667q0-.287 .111-.551 .108-.255 .304-.45 .195-.196 .45-.304 .264-.111 .551-.111h2.834q.287 0 .551 .111 .255 .108 .45 .304 .196 .195 .304 .45 .111 .264 .111 .551v5.667q0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 12.75 13.458"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[12.75px] h-[13.458px] absolute left-[2.125px] top-[1.417px] overflow-visible [z-index:1]"
+                >
+                  <path
+                    d="M-.708 5.666q0-.469 .197-.894 .198-.426 .556-.729l4.955-4.246q.296-.251 .655-.38 .349-.125 .72-.125 .371 0 .72 .125 .359 .129 .652 .377l4.962 4.252q.354 .3 .552 .726 .197 .425 .197 .894v6.375q0 .432-.167 .828-.161 .381-.455 .675-.294 .294-.675 .455-.396 .167-.828 .167h-9.916q-.432 0-.828-.167-.381-.161-.675-.455-.294-.294-.455-.675-.167-.396-.167-.828v-6.375zM.708 5.666v6.375q0 .294 .208 .501 .207 .208 .501 .208h9.916q.294 0 .501-.208 .208-.207 .208-.501v-6.375q0-.156-.066-.298-.066-.142-.189-.246l-4.955-4.246q-.198-.168-.457-.168-.259 0-.454 .165l-4.962 4.252q-.119 .101-.185 .243-.066 .142-.066 .298z"
+                    fill="#607c8c"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-name="市场资讯"
+                class="text-[12px]/[18px] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                市场资讯
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <div
+                  class="box-border w-[11.333px] h-[11.333px] absolute left-[2.125px] top-[2.125px] [outline:1.417px_solid_#607C8C] [outline-offset:-0.708px] rounded-[50%] [z-index:0]"
+                ></div>
+                <svg
+                  viewBox="0 0 3.046 3.046"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[3.046px] h-[3.046px] absolute left-[11.829px] top-[11.829px] overflow-visible [z-index:1]"
+                >
+                  <path
+                    d="M2.545 3.547l-3.046-3.046q-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153l3.046 3.046q.099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.153z"
+                    fill="#607c8c"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-name="资讯清单"
+                class="text-[12px]/[18px] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                资讯清单
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 14.168 13.509"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[14.168px] h-[13.509px] absolute left-[1.415px] top-[1.417px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M6.113-.105q.137-.277 .4-.44 .263-.163 .572-.163 .309 0 .571 .163 .263 .163 .4 .44l1.636 3.315q.087 .175 .245 .291 .159 .115 .352 .143l3.66 .535q.305 .045 .542 .244 .236 .199 .332 .494 .096 .294 .022 .594-.074 .301-.296 .517l-2.647 2.577q-.14 .137-.201 .323-.061 .187-.027 .38l.624 3.641q.054 .303-.063 .591-.116 .288-.368 .471-.251 .183-.561 .204-.31 .022-.585-.124l-3.268-1.719q-.173-.091-.369-.091-.196 0-.369 .091l-3.27 1.72q-.273 .145-.582 .123-.31-.022-.561-.205-.251-.183-.367-.47-.117-.288-.063-.594l.624-3.637q.033-.194-.028-.38-.06-.187-.201-.324l-2.646-2.576q-.222-.214-.297-.515-.075-.302 .021-.597 .095-.296 .333-.495 .238-.2 .546-.244l3.655-.534q.195-.028 .353-.143 .159-.116 .245-.291l1.636-3.315 .635 .314 .597 .382q-.076 .118-.192 .199-.115 .081-.253 .111-.138 .03-.276 .005-.139-.025-.258-.101-.11-.07-.188-.175-.077-.105-.112-.232-.035-.126-.023-.256 .012-.13 .07-.247zM7.383 .523l-.635-.314-.596-.382q.07-.11 .175-.188 .105-.077 .231-.113 .126-.035 .256-.022 .13 .012 .248 .07 .126 .062 .219 .168 .093 .106 .138 .239 .045 .134 .036 .274-.009 .141-.072 .267l-1.635 3.315q-.242 .489-.683 .81-.442 .321-.981 .399l-3.662 .535q.095-.013 .168-.075 .073-.061 .102-.152 .03-.091 .006-.183-.023-.093-.089-.157l2.646 2.576q.392 .381 .56 .901 .169 .519 .077 1.057l-.625 3.643q.017-.094-.019-.182-.036-.089-.113-.145-.077-.056-.172-.063-.095-.006-.178 .037l3.271-1.719q.483-.254 1.028-.254 .546 0 1.029 .254l3.274 1.721q-.084-.045-.18-.038-.095 .006-.172 .063-.077 .056-.113 .144-.036 .089-.02 .179l-.625-3.64q-.092-.539 .077-1.058 .169-.519 .56-.9l2.646-2.576q-.068 .066-.091 .158-.022 .092 .007 .183 .029 .09 .102 .151 .073 .062 .166 .075l-3.659-.535q-.54-.079-.981-.4-.441-.32-.682-.809l-1.636-3.314q.042 .085 .123 .135 .081 .05 .176 .05 .095 0 .175-.05 .081-.05 .123-.135z"
+                    fill="#607c8c"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-name="我的收藏"
+                class="text-[12px]/[18px] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                我的收藏
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 7.083 11.333"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[7.083px] h-[11.333px] absolute left-[7.083px] top-[1.417px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M-.708 7.083v-.708q0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271v.708q0 .141-.054 .271-.054 .131-.153 .23-.1 .1-.23 .154-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.154-.099-.099-.153-.23-.054-.13-.054-.271zM-.708 11.333v-1.416q0-.141 .054-.271 .054-.131 .153-.23 .1-.1 .23-.154 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .154 .099 .099 .153 .23 .054 .13 .054 .271v1.416q0 .141-.054 .271-.054 .131-.153 .23-.1 .1-.23 .154-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.154-.099-.099-.153-.23-.054-.13-.054-.271zM-.708 3.542v-.709q0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271v.709q0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271zM3.542 0v2.833q0 .294 .207 .501 .208 .208 .501 .208h2.833q.141 0 .271 .054 .131 .054 .23 .153 .1 .1 .154 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.154 .23-.099 .099-.23 .153-.13 .054-.271 .054h-2.833q-.432 0-.827-.167-.382-.161-.676-.455-.293-.294-.455-.675-.167-.396-.167-.828v-2.833q0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .131 .054 .23 .153 .1 .1 .154 .23 .054 .13 .054 .271z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 11.333 14.167"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[11.333px] h-[14.167px] absolute left-[2.833px] top-[1.417px] overflow-visible [z-index:1]"
+                >
+                  <path
+                    d="M8.146 13.458h1.771q.293 0 .501-.207 .207-.208 .207-.501v-9.208h.708l-.501 .501-3.541-3.542 .501-.501v.708h-6.375q-.294 0-.501 .208-.208 .207-.208 .501v11.333q0 .192 .097 .358 .072 .121 .091 .261 .019 .139-.017 .276-.035 .136-.12 .248-.085 .113-.207 .184-.122 .071-.261 .09-.14 .019-.276-.016-.136-.036-.249-.121-.112-.085-.183-.207-.291-.497-.291-1.073v-11.333q0-.432 .167-.828 .161-.381 .455-.675 .294-.294 .675-.455 .396-.167 .828-.167h6.375q.069 0 .138 .013 .068 .014 .133 .041 .064 .026 .122 .065 .058 .039 .108 .088l3.541 3.542q.05 .049 .088 .107 .039 .058 .066 .123 .026 .064 .04 .132 .014 .069 .014 .139v9.208q0 .432-.168 .827-.161 .382-.455 .676-.293 .293-.675 .455-.395 .167-.827 .167h-1.771q-.141 0-.271-.054-.13-.054-.23-.153-.1-.1-.154-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.131 .154-.23 .1-.1 .23-.154 .13-.054 .271-.054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <div
+                  class="box-border w-[2.833px] h-[2.833px] absolute left-[5.667px] top-[12.75px] [outline:1.417px_solid_#607C8C] [outline-offset:-0.708px] rounded-[50%] [z-index:2]"
+                ></div>
+              </div>
+              <div
+                data-pencil-name="内部资讯"
+                class="text-[12px]/[18px] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                内部资讯
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center bg-[#e3f2ef] rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 11.333 14.167"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[11.333px] h-[14.167px] absolute left-[2.833px] top-[1.417px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M7.792 .708h-6.375q-.294 0-.501 .208-.208 .207-.208 .501v11.333q0 .293 .208 .501 .207 .207 .501 .207h8.5q.293 0 .501-.207 .207-.208 .207-.501v-9.208h.708l-.501 .501-3.541-3.542 .501-.501v.708zM7.792-.708q.069 0 .138 .013 .068 .014 .133 .041 .064 .026 .122 .065 .058 .039 .108 .088l3.541 3.542q.05 .049 .088 .107 .039 .058 .066 .123 .026 .064 .04 .132 .014 .069 .014 .139v9.208q0 .432-.168 .827-.161 .382-.455 .676-.293 .293-.675 .455-.395 .167-.827 .167h-8.5q-.432 0-.828-.167-.381-.162-.675-.455-.294-.294-.455-.676-.167-.395-.167-.827v-11.333q0-.432 .167-.828 .161-.381 .455-.675 .294-.294 .675-.455 .396-.167 .828-.167h6.375z"
+                    fill="#056b76"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 8.5 10.625"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[8.5px] h-[10.625px] absolute left-[5.667px] top-[1.417px] overflow-visible [z-index:1]"
+                >
+                  <path
+                    d="M4.958 0v2.833q0 .294 .208 .501 .207 .208 .501 .208h2.833q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054h-2.833q-.432 0-.828-.167-.381-.161-.675-.455-.294-.294-.455-.675-.167-.396-.167-.828v-2.833q0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271zM1.417 5.667h-1.417q-.141 0-.271-.054-.13-.054-.23-.154-.099-.099-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h1.417q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .131-.153 .23-.1 .1-.23 .154-.13 .054-.271 .054zM5.667 8.5h-5.667q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.131 .153-.23 .1-.1 .23-.154 .13-.054 .271-.054h5.667q.141 0 .271 .054 .13 .054 .23 .154 .099 .099 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054zM5.667 11.333h-5.667q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h5.667q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054z"
+                    fill="#056b76"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-name="市场动态日报"
+                class="text-[12px]/[18px] box-border text-[#056b76] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                市场动态日报
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 12.75 8.5"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[12.75px] h-[8.5px] absolute left-[2.125px] top-[4.25px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M0 3.542h.007q.141 0 .271 .054 .13 .054 .23 .153 .1 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.053 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054h-.007q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054zM0 7.792h.007q.141 0 .271 .054 .13 .054 .23 .153 .1 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.053 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054h-.007q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054zM0-.708h.007q.141 0 .271 .054 .13 .054 .23 .153 .1 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.053 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054h-.007q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054zM3.542 3.542h9.208q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054h-9.208q-.141 0-.271-.054-.131-.054-.23-.153-.1-.1-.154-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .154-.23 .099-.099 .23-.153 .13-.054 .271-.054zM3.542 7.792h9.208q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054h-9.208q-.141 0-.271-.054-.131-.054-.23-.153-.1-.1-.154-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .154-.23 .099-.099 .23-.153 .13-.054 .271-.054zM3.542-.708h9.208q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054h-9.208q-.141 0-.271-.054-.131-.054-.23-.153-.1-.1-.154-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .154-.23 .099-.099 .23-.153 .13-.054 .271-.054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-name="资讯管理"
+                class="text-[12px]/[18px] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                资讯管理
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 4.958 1"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[4.958px] h-[1px] absolute left-[9.917px] top-[2.833px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M4.958 .708h-4.958q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h4.958q.141 0 .271 .054 .131 .054 .23 .153 .1 .1 .154 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.154 .23-.099 .099-.23 .153-.13 .054-.271 .054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 4.958 1"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[4.958px] h-[1px] absolute left-[2.125px] top-[2.833px] overflow-visible [z-index:1]"
+                >
+                  <path
+                    d="M4.958 .708h-4.958q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h4.958q.141 0 .271 .054 .131 .054 .23 .153 .1 .1 .154 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.154 .23-.099 .099-.23 .153-.13 .054-.271 .054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 6.375 1"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[6.375px] h-[1px] absolute left-[8.5px] top-[8.5px] overflow-visible [z-index:2]"
+                >
+                  <path
+                    d="M6.375 .708h-6.375q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h6.375q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 3.542 1"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[3.542px] h-[1px] absolute left-[2.125px] top-[8.5px] overflow-visible [z-index:3]"
+                >
+                  <path
+                    d="M3.542 .708h-3.542q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h3.542q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 3.542 1"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[3.542px] h-[1px] absolute left-[11.333px] top-[14.167px] overflow-visible [z-index:4]"
+                >
+                  <path
+                    d="M3.542 .708h-3.542q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h3.542q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 6.375 1"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[6.375px] h-[1px] absolute left-[2.125px] top-[14.167px] overflow-visible [z-index:5]"
+                >
+                  <path
+                    d="M6.375 .708h-6.375q-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054h6.375q.141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23-.1 .099-.23 .153-.13 .054-.271 .054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 1 2.833"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[1px] h-[2.833px] absolute left-[9.917px] top-[1.417px] overflow-visible [z-index:6]"
+                >
+                  <path
+                    d="M.708 0v2.833q0 .141-.054 .271-.054 .131-.153 .23-.1 .1-.23 .154-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.154-.099-.099-.153-.23-.054-.13-.054-.271v-2.833q0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 1 2.833"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[1px] h-[2.833px] absolute left-[5.667px] top-[7.083px] overflow-visible [z-index:7]"
+                >
+                  <path
+                    d="M.708 0v2.833q0 .141-.054 .271-.054 .131-.153 .23-.1 .1-.23 .154-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.154-.099-.099-.153-.23-.054-.13-.054-.271v-2.833q0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <svg
+                  viewBox="0 0 1 2.833"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[1px] h-[2.833px] absolute left-[11.333px] top-[12.75px] overflow-visible [z-index:8]"
+                >
+                  <path
+                    d="M.708 0v2.833q0 .141-.054 .271-.054 .131-.153 .23-.1 .1-.23 .154-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.154-.099-.099-.153-.23-.054-.13-.054-.271v-2.833q0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153 .099 .1 .153 .23 .054 .13 .054 .271z"
+                    fill="#607c8c"
+                  />
+                </svg>
+              </div>
+              <div
+                data-pencil-name="标签规则"
+                class="text-[12px]/[18px] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                标签规则
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-full h-[40px] shrink-0 flex flex-row gap-[10px] p-[0px_10px] justify-start items-center rounded-[6px]"
+            >
+              <div
+                data-pencil-name="svg"
+                class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+              >
+                <svg
+                  viewBox="0 0 12.775 14.167"
+                  preserveAspectRatio="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="box-border w-[12.775px] h-[14.167px] absolute left-[2.112px] top-[1.417px] overflow-visible [z-index:0]"
+                >
+                  <path
+                    d="M6.544 .708h-.312q-.294 0-.501 .208-.207 .207-.207 .501v.127q-.001 .57-.286 1.062-.284 .493-.777 .777l-.303 .176q-.495 .286-1.064 .286-.569 0-1.063-.285l.355-.613-.334 .625-.106-.057q-.003-.001-.005-.003-.003-.001-.005-.003-.003-.001-.005-.003-.003-.001-.006-.002-.253-.147-.537-.071-.283 .076-.429 .329l-.156 .269q-.146 .253-.07 .536 .075 .283 .329 .43 .005 .003 .009 .006 .005 .003 .01 .006 .005 .002 .009 .006 .005 .003 .01 .006l.106 .07-.393 .59 .354-.614q.49 .283 .775 .773 .284 .489 .288 1.055v.365q.002 .569-.283 1.065-.285 .496-.78 .781l-.096 .058q-.263 .152-.338 .436-.076 .283 .07 .536l.156 .269q.146 .253 .429 .329 .284 .076 .537-.071 .003-.001 .006-.003 .002-.001 .005-.003 .002-.001 .005-.003 .002-.001 .005-.002l.106-.057 .334 .625-.355-.613q.494-.285 1.063-.285 .569 0 1.062 .285l.307 .178q.491 .283 .775 .776 .285 .492 .286 1.061v.128q0 .293 .207 .501 .207 .207 .501 .207h.312q.293 0 .5-.207 .208-.208 .208-.501v-.128q0-.569 .285-1.061 .285-.493 .777-.777l.303-.176q.495-.286 1.064-.286 .57 0 1.063 .285l-.354 .613 .333-.625 .106 .057q.003 .001 .006 .002 .002 .002 .005 .003 .002 .002 .005 .003 .002 .002 .005 .003 .254 .147 .537 .071 .283-.076 .43-.329l.152-.27q.149-.259 .074-.543-.076-.283-.33-.429l.356-.613-.334 .625-.106-.057q-.003-.001-.005-.003-.003-.001-.006-.003-.002-.001-.005-.003-.002-.001-.005-.003-.495-.285-.78-.781-.285-.496-.282-1.067v-.352q-.003-.569 .282-1.064 .285-.496 .78-.782l.096-.057q.263-.153 .339-.436 .075-.283-.071-.537l-.155-.268q-.147-.253-.43-.329-.283-.076-.537 .071-.003 .001-.005 .002-.003 .002-.005 .003-.003 .002-.005 .003-.003 .002-.006 .003l-.106 .057-.333-.625 .354 .613q-.493 .285-1.063 .285-.569 0-1.062-.285l-.307-.178q-.49-.283-.775-.776-.285-.492-.285-1.061v-.128q0-.294-.208-.501-.207-.208-.5-.208-.141 0-.272-.054-.13-.054-.229-.153-.1-.1-.154-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .154-.23 .099-.099 .229-.153 .131-.054 .272-.054 .431 0 .827 .167 .381 .161 .675 .455 .294 .294 .455 .675 .168 .396 .168 .828v.126q0 .19 .095 .354 .094 .164 .261 .26l.302 .176q.165 .095 .354 .095 .19 0 .355-.095 .002-.001 .005-.003 .002-.001 .005-.003 .003-.001 .005-.002 .003-.002 .005-.003l.107-.057 .333 .625-.354-.614q.374-.215 .799-.268 .411-.051 .812 .056 .401 .107 .731 .357 .343 .258 .559 .631l.156 .27q.216 .374 .269 .8 .051 .41-.057 .811-.107 .401-.356 .731-.258 .343-.622 .553l-.117 .07q-.165 .095-.26 .261-.095 .165-.094 .358v.357q0 .191 .094 .356 .095 .165 .26 .26l-.354 .614 .334-.625 .106 .057q.003 .001 .005 .003 .003 .001 .006 .003 .002 .001 .005 .003 .003 .001 .006 .003 .373 .216 .631 .558 .249 .331 .356 .732 .108 .4 .057 .811-.053 .426-.265 .793l-.16 .284q-.216 .373-.559 .631-.33 .249-.731 .356-.401 .108-.812 .057-.425-.053-.799-.269l.354-.613-.333 .625-.107-.057q-.002-.001-.005-.003-.002-.001-.005-.003-.003-.001-.005-.003-.003-.001-.005-.003-.165-.094-.355-.094-.189 0-.352 .093l-.306 .179q-.165 .094-.259 .258-.095 .165-.095 .353v.128q0 .432-.168 .827-.161 .382-.455 .676-.294 .293-.675 .455-.396 .167-.827 .167h-.312q-.432 0-.828-.167-.381-.162-.675-.455-.294-.294-.455-.676-.167-.395-.167-.827v-.127q0-.189-.095-.354-.095-.164-.261-.26l-.303-.176q-.164-.094-.354-.094-.19 0-.354 .094-.003 .002-.005 .003-.003 .002-.006 .003-.002 .002-.005 .003-.002 .002-.005 .003l-.106 .057-.334-.625 .354 .613q-.373 .216-.799 .269-.411 .051-.811-.057-.401-.107-.732-.356-.342-.258-.558-.632l-.157-.27q-.215-.373-.268-.799-.051-.41 .056-.811 .107-.401 .356-.732 .259-.342 .622-.553l.117-.07q.165-.095 .26-.26 .095-.165 .094-.359v-.357q-.001-.188-.096-.351-.095-.163-.258-.258-.005-.003-.01-.006-.005-.002-.01-.005-.004-.003-.009-.007-.005-.003-.01-.006l-.106-.071 .393-.589-.355 .613q-.373-.216-.632-.559-.249-.33-.356-.731-.107-.401-.056-.811 .053-.426 .269-.801l.156-.269q.216-.373 .558-.631 .331-.25 .732-.357 .4-.107 .811-.056 .426 .053 .799 .268l-.354 .614 .334-.625 .106 .057q.003 .001 .005 .003 .003 .001 .005 .002 .003 .002 .006 .003 .002 .002 .005 .003 .164 .095 .354 .095 .19 0 .352-.094l.307-.178q.164-.095 .259-.259 .095-.164 .095-.353v-.127q0-.432 .167-.828 .161-.381 .455-.675 .294-.294 .675-.455 .396-.167 .828-.167h.312q.14 0 .271 .054 .13 .054 .229 .153 .1 .1 .154 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.154 .23-.099 .099-.229 .153-.131 .054-.271 .054z"
+                    fill="#607c8c"
+                  />
+                </svg>
+                <div
+                  class="box-border w-[4.25px] h-[4.25px] absolute left-[6.375px] top-[6.375px] [outline:1.417px_solid_#607C8C] [outline-offset:-0.708px] rounded-[50%] [z-index:1]"
+                ></div>
+              </div>
+              <div
+                data-pencil-name="系统管理"
+                class="text-[12px]/[18px] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                系统管理
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="div"
+            class="box-border w-[189px] h-fit absolute left-[12px] top-[896px] flex flex-col gap-[6px] p-[13px_9px_0px_9px] justify-start items-start [border-width:1px_0px_0px_0px] [border-style:solid] [border-color:#eaf1f4] [z-index:2]"
+          >
+            <div
+              data-pencil-name="span"
+              class="box-border w-full h-[13px] shrink-0 flex flex-row gap-[5px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="i"
+                class="box-border w-[6px] shrink-0 h-[6px] [box-shadow:0px_0px_3px_#70c6a61f] bg-[#70c6a6] rounded-[50%]"
+              ></div>
+              <div
+                data-pencil-name="资讯服务已就绪"
+                class="text-[9px]/[normal] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                资讯服务已就绪
+              </div>
+            </div>
+            <div
+              data-pencil-name="内部演示环境"
+              class="text-[8px]/[12px] box-border text-[#8097a4] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+            >
+              内部演示环境
+            </div>
+          </div>
+        </div>
+        <div
+          data-pencil-name="div"
+          class="box-border w-fit shrink-0 h-[954px] flex flex-col gap-[13px] p-[24px_28px_46px_28px] justify-start items-start overflow-hidden"
+        >
+          <div
+            data-pencil-name="header"
+            class="box-border w-[1170px] h-[87.09px] shrink-0 flex flex-row gap-[24px] justify-between items-start"
+          >
+            <div
+              data-pencil-name="div"
+              class="box-border w-[353.38px] shrink-0 h-[81.09px] flex flex-col gap-0 justify-start items-start"
+            >
+              <div
+                data-pencil-name="MARKET DAILY BRIEF"
+                class="box-border w-full h-[13px] shrink-0 relative"
+              >
+                <div
+                  data-pencil-name="Icon"
+                  class="box-border w-[18px] h-[1px] absolute left-0 top-0 bg-[#087f8c] [z-index:0]"
+                ></div>
+                <div
+                  class="box-border w-[353.38px] h-[13px] absolute left-0 top-0 flex flex-col gap-0 justify-center items-start [z-index:1]"
+                >
+                  <div
+                    class="text-[9px]/[13px] box-border text-[#056b76] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold tracking-[0.81px] text-left [white-space:nowrap]"
+                  >
+                    MARKET DAILY BRIEF
+                  </div>
+                </div>
+              </div>
+              <div data-pencil-name="spacer" class="box-border w-full h-[6px] shrink-0"></div>
+              <div
+                data-pencil-name="市场动态日报"
+                class="text-[28px]/[36px] box-border text-[#183847] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-left [white-space:nowrap]"
+              >
+                市场动态日报
+              </div>
+              <div data-pencil-name="spacer" class="box-border w-full h-[7px] shrink-0"></div>
+              <div
+                data-pencil-name="AI 生成后进入待发布状态；管理员可编辑、发布，并在发布后继续修订。"
+                class="text-[11px]/[19px] box-border w-[700px] text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left"
+              >
+                按管理员配置的日报 Prompt 整理近 2 天资讯；每日生成一份待发布日报。
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="section"
+            class="box-border w-[1170px] h-fit shrink-0 [box-shadow:0px_1px_2px_#10263608] flex flex-row gap-[12px] p-[14px_16px] justify-start items-end bg-[#ffffff] [border:1px_solid_#dce5e9] rounded-[8px]"
+          >
+            <div
+              data-pencil-name="div"
+              class="box-border [flex:1_1_0] h-fit flex flex-col gap-[3px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="当前方案"
+                class="text-[8px]/[12px] box-border text-[#8097a4] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                当前方案
+              </div>
+              <div
+                data-pencil-name="海外乘用车重点日报"
+                class="text-[12px]/[18px] box-border text-[#183847] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+              >
+                海外乘用车重点日报
+              </div>
+            </div>
+            <div
+              data-pencil-name="label"
+              class="box-border w-[100px] shrink-0 h-[50px] flex flex-col gap-[6px] justify-start items-start"
+            >
+              <div
+                data-pencil-name="日期"
+                class="text-[9px]/[normal] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                日期
+              </div>
+              <div
+                data-pencil-name="2026-11-27"
+                class="box-border w-full h-[31px] shrink-0 flex flex-col gap-0 p-[0px_9px] justify-center items-start bg-[#f8fafb] [border:1px_solid_#dce5e9] rounded-[5px] overflow-hidden"
+              >
+                <div
+                  class="text-[9px]/[normal] box-border w-[82px] text-[#183847] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left"
+                >
+                  2026-11-27
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="label"
+              class="box-border w-[100px] shrink-0 h-[29px] flex flex-row gap-[9px] p-[0px_5px_7px_4px] justify-start items-center"
+            >
+              <div
+                data-pencil-name="input"
+                class="box-border w-[28px] shrink-0 h-[16px] bg-[#f8fafb]"
+              ></div>
+              <div
+                data-pencil-name="自动发送设置"
+                class="text-[9px]/[normal] box-border text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                自动发送设置
+              </div>
+            </div>
+          </div>
+          <div
+            data-pencil-name="article"
+            class="box-border w-[1170px] h-[88.9px] shrink-0 bg-[#ffffff] [border:1px_solid_#dce5e9] rounded-[8px] relative"
+          >
+            <div
+              data-pencil-name="span"
+              class="box-border w-[80px] h-fit absolute left-[18px] top-[23.7px] flex flex-col gap-[2px] p-[0px_15px_0px_0px] justify-start items-start [border-width:0px_1px_0px_0px] [border-style:solid] [border-color:#dce5e9] [z-index:0]"
+            >
+              <div
+                data-pencil-name="11.09"
+                class="text-[19px]/[28px] box-border text-[#056b76] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+              >
+                11.09
+              </div>
+              <div
+                data-pencil-name="2026"
+                class="text-[8px]/[12px] box-border text-[#8097a4] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                2026
+              </div>
+            </div>
+            <div
+              data-pencil-name="button"
+              class="box-border w-[811px] h-fit absolute left-[114px] top-[17px] flex flex-col gap-[5px] justify-start items-start [z-index:1]"
+            >
+              <div
+                data-pencil-name="海外乘用车市场动态日报"
+                class="text-[13px]/[18px] box-border text-[#183847] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [white-space:nowrap]"
+              >
+                海外乘用车市场动态日报
+              </div>
+              <div
+                data-pencil-name="本期重点关注海外市场政策变化、主要车企区域布局与电动化技术进展。欧洲政策调整仍处"
+                class="box-border w-full h-[14.4px] shrink-0 flex flex-col gap-0 justify-start items-start overflow-hidden"
+              >
+                <div
+                  class="text-[9px]/[14px] box-border w-[811px] text-[#607c8c] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left"
+                >
+                  本期重点关注海外市场政策变化、主要车企区域布局与电动化技术进展。欧洲政策调整仍处执行细则讨论阶段，北美本地化投入与东南亚补能网络建设持续推进。建议销售与市场团队结合原始来源，持续核实政策时间、项目落地与区域业务计划。
+                </div>
+              </div>
+              <div
+                data-pencil-name="6 条重点资讯 · AI 创建 · 更新于 2026-11-19 14:15"
+                class="text-[8px]/[12px] box-border text-[#8097a4] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+              >
+                6 条重点资讯 · AI 创建 · 更新于 2026-11-19 14:15
+              </div>
+            </div>
+            <div
+              data-pencil-name="已发布"
+              class="box-border w-[45px] h-[18px] absolute left-[941px] top-[35.45px] bg-[#e5f4eb] rounded-[4px] [z-index:2]"
+            >
+              <div
+                data-pencil-name="Icon"
+                class="box-border w-[5px] h-[5px] absolute left-[6px] top-[3px] bg-[#267453] rounded-[50%] [z-index:0]"
+              ></div>
+              <div
+                class="box-border w-[45px] h-[18px] absolute left-0 top-0 flex flex-col gap-0 p-[3px_6px] justify-center items-start [z-index:1]"
+              >
+                <div
+                  class="text-[8px]/[12px] box-border text-[#267453] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap]"
+                >
+                  已发布
+                </div>
+              </div>
+            </div>
+            <div
+              data-pencil-name="div"
+              class="box-border w-[150px] h-fit absolute left-[1002px] top-[28.95px] flex flex-row gap-[8px] justify-end items-center [z-index:3]"
+            >
+              <div
+                data-pencil-name="编辑"
+                class="text-[9px]/[13px] box-border text-[#056b76] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-center [white-space:nowrap]"
+              >
+                编辑
+              </div>
+              <div
+                data-pencil-name="button"
+                class="box-border w-[31px] shrink-0 h-[31px] flex flex-row gap-0 justify-center items-center rounded-[5px]"
+              >
+                <div
+                  data-pencil-name="svg"
+                  class="box-border w-[17px] shrink-0 h-[17px] overflow-hidden relative"
+                >
+                  <svg
+                    viewBox="0 0 4.25 8.5"
+                    preserveAspectRatio="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="box-border w-[4.25px] h-[8.5px] absolute left-[6.375px] top-[4.25px] overflow-visible [z-index:0]"
+                  >
+                    <path
+                      d="M-.501 7.999l4.25-4.25 .501 .501-.501 .501-4.25-4.25q-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23 .1-.099 .23-.153 .13-.054 .271-.054 .141 0 .271 .054 .13 .054 .23 .153l4.25 4.25q.099 .1 .153 .23 .054 .13 .054 .271 0 .141-.054 .271-.054 .13-.153 .23l-4.25 4.25q-.1 .099-.23 .153-.13 .054-.271 .054-.141 0-.271-.054-.13-.054-.23-.153-.099-.1-.153-.23-.054-.13-.054-.271 0-.141 .054-.271 .054-.13 .153-.23z"
+                      fill="#8097a4"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        data-pencil-name="配置日报规则按钮"
+        class="box-border w-[126px] h-[34px] absolute left-[930px] top-[70px] bg-[#FFFFFF] [outline:1px_solid_#DDE7E8] [outline-offset:-0.5px] rounded-[6px] [z-index:2]"
+      >
+        <svg
+          data-pencil-name="配置日报规则按钮图标"
+          viewBox="0 0 14 14"
+          preserveAspectRatio="xMidYMid meet"
+          data-icon-name="sliders-horizontal"
+          data-icon-set="lucide"
+          xmlns="http://www.w3.org/2000/svg"
+          class="box-border w-[14px] h-[14px] absolute left-[10px] top-[10px] overflow-visible [z-index:0]"
+        >
+          <path
+            d="M7.981 1.203q-.239 .086-.352 .338-.027 .055-.041 .223l-.014 1.093q0 1.217 .014 1.316 .055 .25 .249 .383 .199 .133 .438 .092 .096-.013 .164-.047 .072-.038 .14-.113 .072-.079 .106-.154 .038-.079 .045-.14 .006-.065 .02-.328v-.366l3.654-.014 .099-.041q.267-.126 .321-.42 .055-.294-.154-.506-.14-.14-.334-.167-.113-.028-1.85-.028h-1.736v-.366q-.014-.263-.02-.324-.007-.065-.045-.14-.034-.079-.126-.161-.089-.085-.182-.12-.088-.037-.208-.037-.12 0-.188 .027zM1.651 2.352q-.181 .027-.321 .167-.209 .212-.154 .506 .054 .294 .321 .42l.099 .041h4.382l.099-.041q.082-.044 .157-.112 .079-.072 .113-.141 .038-.071 .051-.181 .041-.198-.051-.366-.089-.167-.283-.266l-.1-.041h-2.115q-2.113-.014-2.198 .014zM4.522 5.264q-.14 .041-.26 .16-.119 .12-.154 .246-.034 .127-.034 .448v.308h-2.491l-.086 .054q-.181 .1-.28 .267-.041 .086-.041 .253 0 .167 .041 .246 .044 .075 .126 .161 .086 .082 .154 .126l.086 .041h2.491v.308q0 .321 .034 .448 .035 .126 .147 .239 .199 .195 .462 .174 .266-.02 .42-.246l.014-.014q.058-.068 .072-.15 .013-.085 .027-.352v-1.948q-.014-.281-.027-.363-.014-.085-.072-.153v-.014q-.096-.14-.28-.209-.182-.071-.349-.03zM6.846 6.439q-.113 .028-.219 .12-.102 .092-.153 .185-.048 .089-.048 .256 0 .167 .041 .246 .044 .075 .126 .161 .086 .082 .154 .126l.086 .041h5.585l.085-.041q.068-.044 .15-.126 .086-.086 .127-.161 .044-.079 .044-.246 0-.167-.041-.253-.099-.167-.28-.267l-.085-.054h-2.772q-2.759 0-2.8 .013zM9.225 9.352q-.126 .013-.246 .106-.116 .088-.174 .215l-.041 .099v2.632l.041 .099q.126 .267 .42 .314 .294 .048 .506-.147 .082-.085 .14-.181 .027-.085 .034-.147 .007-.065 .021-.318v-.348l2.451-.014 .112-.041q.209-.113 .291-.321 .085-.212 .007-.421-.076-.212-.284-.324l-.099-.041-2.478-.014v-.294q0-.294-.028-.393-.041-.236-.232-.369-.188-.133-.441-.092zM1.61 10.514q-.127 .027-.239 .133-.11 .106-.168 .232-.068 .209 .014 .428 .085 .215 .294 .314l.113 .041h5.502l.113-.041q.209-.113 .291-.321 .085-.212 .007-.421-.076-.212-.284-.324l-.099-.041-2.731-.014q-2.728 0-2.813 .014z"
+            fill="#0b7f8a"
+          />
+        </svg>
+        <div
+          data-pencil-name="配置日报规则按钮文字"
+          class="text-[10px]/[normal] box-border w-[86px] absolute left-[30px] top-[9px] text-[#18313A] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-center [z-index:1]"
+        >
+          配置日报规则
+        </div>
+      </div>
+      <div
+        data-pencil-name="配置定时任务按钮"
+        class="box-border w-[126px] h-[34px] absolute left-[1064px] top-[70px] bg-[#FFFFFF] [outline:1px_solid_#DDE7E8] [outline-offset:-0.5px] rounded-[6px] [z-index:3]"
+      >
+        <svg
+          data-pencil-name="配置定时任务按钮图标"
+          viewBox="0 0 14 14"
+          preserveAspectRatio="xMidYMid meet"
+          data-icon-name="calendar"
+          data-icon-set="lucide"
+          xmlns="http://www.w3.org/2000/svg"
+          class="box-border w-[14px] h-[14px] absolute left-[10px] top-[10px] overflow-visible [z-index:0]"
+        >
+          <path
+            d="M4.577 .602q-.123 .013-.243 .099-.12 .082-.191 .194-.041 .086-.055 .206-.014 .116-.014 .355v.294l-1.329 .014q-.14 .013-.24 .027-.502 .14-.854 .506-.349 .362-.448 .882-.027 .095-.027 .81v7.994l.054 .154q.158 .52 .561 .862 .407 .341 .94 .399 .154 .028 4.269 .028 4.115 0 4.269-.028 .308-.027 .588-.167 .325-.154 .561-.441 .239-.287 .352-.653l.054-.154v-7.994q0-.715-.027-.81-.099-.52-.451-.882-.349-.366-.851-.506-.099-.014-.24-.027l-1.329-.014v-.294q0-.321-.034-.455-.035-.133-.147-.246-.14-.14-.359-.16-.216-.021-.376 .092-.161 .109-.219 .294-.027 .055-.034 .133-.007 .075-.007 .301v.335h-3.5v-.349q0-.239-.007-.307-.007-.072-.034-.127-.085-.212-.253-.307-.167-.099-.379-.058zM4.074 3.274q.014 .253 .021 .318 .007 .062 .034 .147 .058 .096 .14 .181 .212 .195 .506 .147 .294-.047 .42-.314 .028-.086 .035-.14 .006-.058 .02-.322v-.365h3.5v.365q.014 .264 .021 .322 .006 .054 .034 .14 .126 .267 .42 .314 .294 .048 .506-.147 .082-.085 .14-.181 .027-.085 .034-.147 .007-.065 .021-.318v-.348h1.316l.085 .041q.082 .044 .157 .123 .079 .075 .12 .16 .044 .083 .058 .281 .014 .195 .014 .851v.868h-9.352l.014-1.723q.014-.167 .027-.208 .099-.267 .352-.366 .055-.014 .168-.027h1.189zM11.662 9.099q0 1.89-.007 2.303-.007 .414-.02 .455-.099 .253-.352 .352l-.096 .041h-8.374l-.096-.041q-.154-.058-.266-.198l-.028-.028q-.044-.054-.058-.153-.027-.141-.027-.602l-.014-4.802h9.352z"
+            fill="#0b7f8a"
+          />
+        </svg>
+        <div
+          data-pencil-name="配置定时任务按钮文字"
+          class="text-[10px]/[normal] box-border w-[86px] absolute left-[30px] top-[9px] text-[#18313A] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-center [z-index:1]"
+        >
+          配置定时任务
+        </div>
+      </div>
+      <div
+        data-pencil-name="立即编制日报按钮"
+        class="box-border w-[130px] h-[34px] absolute left-[1198px] top-[70px] bg-[#0B7F8A] rounded-[6px] [z-index:4]"
+      >
+        <svg
+          data-pencil-name="立即编制日报按钮图标"
+          viewBox="0 0 14 14"
+          preserveAspectRatio="xMidYMid meet"
+          data-icon-name="play"
+          data-icon-set="lucide"
+          xmlns="http://www.w3.org/2000/svg"
+          class="box-border w-[14px] h-[14px] absolute left-[10px] top-[10px] overflow-visible [z-index:0]"
+        >
+          <path
+            d="M3.753 1.203q-.533 .099-.919 .492-.383 .39-.469 .909-.027 .154-.027 4.396 0 4.242 .027 4.396 .086 .519 .475 .909 .534 .547 1.32 .519 .195-.013 .341-.048 .147-.037 .315-.106 .126-.058 3.589-2.078 3.466-2.023 3.637-2.136 .235-.154 .417-.383 .184-.232 .273-.506 .092-.273 .092-.567 0-.294-.085-.574-.195-.533-.656-.855-.113-.082-3.6-2.112-3.486-2.03-3.612-2.102-.25-.127-.551-.168-.3-.041-.567 .014zM4.313 2.393q.124 .044 3.63 2.095 3.511 2.051 3.559 2.102 .047 .048 .105 .157 .028 .072 .041 .12 .014 .048 .014 .133 0 .085-.014 .133-.013 .048-.041 .12-.058 .109-.116 .167-.054 .055-3.616 2.13-3.562 2.071-3.667 2.098-.106 .028-.206 .014-.321-.072-.447-.335l-.041-.099v-8.456l.041-.099q.099-.209 .321-.291 .226-.085 .437 .011z"
+            fill="#ffffff"
+          />
+        </svg>
+        <div
+          data-pencil-name="立即编制日报按钮文字"
+          class="text-[10px]/[normal] box-border w-[90px] absolute left-[30px] top-[9px] text-[#FFFFFF] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-center [z-index:1]"
+        >
+          立即编制日报
+        </div>
+      </div>
+      <div
+        data-pencil-name="新版日报方案摘要"
+        class="box-border w-[1170px] h-[78px] absolute left-[242px] top-[170px] bg-[#FFFFFF] [outline:1px_solid_#DDE7E8] [outline-offset:-0.5px] rounded-[7px] [z-index:5]"
+      >
+        <div
+          data-pencil-name="当前方案标签"
+          class="text-[9px]/[normal] box-border w-[100px] absolute left-[18px] top-[12px] text-[#71848A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [z-index:0]"
+        >
+          当前方案
+        </div>
+        <div
+          data-pencil-name="当前方案值"
+          class="text-[13px]/[normal] box-border w-[220px] absolute left-[18px] top-[31px] text-[#17354B] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [z-index:1]"
+        >
+          海外乘用车重点日报
+        </div>
+        <div
+          data-pencil-name="取值窗口标签"
+          class="text-[9px]/[normal] box-border w-[100px] absolute left-[280px] top-[12px] text-[#71848A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [z-index:2]"
+        >
+          取值窗口
+        </div>
+        <div
+          data-pencil-name="取值窗口值"
+          class="text-[12px]/[normal] box-border w-[180px] absolute left-[280px] top-[31px] text-[#17354B] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [z-index:3]"
+        >
+          近 2 天获取的资讯
+        </div>
+        <div
+          data-pencil-name="定时任务标签"
+          class="text-[9px]/[normal] box-border w-[100px] absolute left-[520px] top-[12px] text-[#71848A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [z-index:4]"
+        >
+          定时任务
+        </div>
+        <div
+          data-pencil-name="定时任务值"
+          class="text-[12px]/[normal] box-border w-[220px] absolute left-[520px] top-[31px] text-[#17354B] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [z-index:5]"
+        >
+          每日 09:00（北京时间）
+        </div>
+        <div
+          data-pencil-name="最近执行标签"
+          class="text-[9px]/[normal] box-border w-[100px] absolute left-[810px] top-[12px] text-[#71848A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [z-index:6]"
+        >
+          最近定时执行
+        </div>
+        <div
+          data-pencil-name="最近执行值"
+          class="text-[11px]/[normal] box-border w-[310px] absolute left-[810px] top-[31px] text-[#18313A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [z-index:7]"
+        >
+          2026-11-27 14:31 · 已执行
+        </div>
+      </div>
+      <div
+        data-pencil-name="定时遮罩"
+        class="box-border w-[1440px] h-[1000px] absolute left-0 top-0 bg-[#0E2A3BAA] [z-index:6]"
+      ></div>
+      <div
+        data-pencil-name="定时弹窗"
+        class="box-border w-[740px] h-[390px] absolute left-[350px] top-[285px] bg-[#FFFFFF] [outline:1px_solid_#C9D9DC] [outline-offset:-0.5px] rounded-[10px] [z-index:7]"
+      >
+        <div
+          data-pencil-name="定时标题"
+          class="text-[20px]/[normal] box-border absolute left-[24px] top-[18px] text-[#17354B] font-['Noto_Sans_SC',system-ui,sans-serif] font-bold text-left [white-space:nowrap] [z-index:0]"
+        >
+          配置定时任务
+        </div>
+        <div
+          data-pencil-name="定时说明"
+          class="text-[10px]/[normal] box-border w-[650px] absolute left-[24px] top-[56px] text-[#71848A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [z-index:1]"
+        >
+          每日按北京时间执行一次；若当日已有日报则自动跳过。
+        </div>
+        <svg
+          data-pencil-name="关闭"
+          viewBox="0 0 17 17"
+          preserveAspectRatio="xMidYMid meet"
+          data-icon-name="x"
+          data-icon-set="lucide"
+          xmlns="http://www.w3.org/2000/svg"
+          class="box-border w-[17px] h-[17px] absolute left-[692px] top-[24px] overflow-visible [z-index:2]"
+        >
+          <path
+            d="M4.063 3.569q-.307 .104-.46 .374-.05 .104-.05 .307 0 .203 .05 .307 .054 .1 1.971 2.021l1.922 1.922-1.922 1.922q-1.917 1.921-1.971 2.025-.05 .1-.05 .286 0 .187 .041 .291 .046 .1 .162 .22 .12 .116 .22 .162 .104 .041 .291 .041 .186 0 .286-.05 .104-.053 2.025-1.971l1.922-1.922 1.922 1.922q1.921 1.918 2.021 1.971 .104 .05 .29 .05 .187 0 .287-.041 .104-.046 .22-.162 .12-.12 .162-.22 .045-.104 .045-.291 0-.186-.054-.286-.049-.104-1.967-2.025l-1.922-1.922 1.922-1.922q1.918-1.921 1.967-2.021 .054-.104 .054-.307 0-.203-.049-.307-.121-.204-.341-.324-.07-.033-.12-.05-.05-.016-.187-.016-.137 0-.187 .016-.05 .017-.137 .05-.12 .071-2.021 1.976l-1.905 1.901-3.432-3.416q-.378-.357-.511-.461-.104-.066-.241-.066h-.033q-.17 0-.22 .016z"
+            fill="#71848a"
+          />
+        </svg>
+        <div
+          data-pencil-name="启用勾选框"
+          class="box-border w-[20px] h-[20px] absolute left-[24px] top-[112px] bg-[#0B7F8A] rounded-[4px] [z-index:3]"
+        ></div>
+        <svg
+          data-pencil-name="勾选"
+          viewBox="0 0 16 16"
+          preserveAspectRatio="xMidYMid meet"
+          data-icon-name="check"
+          data-icon-set="lucide"
+          xmlns="http://www.w3.org/2000/svg"
+          class="box-border w-[16px] h-[16px] absolute left-[26px] top-[114px] overflow-visible [z-index:4]"
+        >
+          <path
+            d="M13.121 3.375q-.082 .016-.148 .066-.063 .047-3.516 3.504l-3.457 3.438-1.473-1.473q-1.472-1.469-1.578-1.515-.101-.051-.254-.051-.152 0-.265 .043-.11 .039-.215 .129-.102 .086-.152 .195-.032 .082-.04 .129-.007 .047-.007 .16v.047q-.016 .129 .047 .226 .082 .125 .417 .461 .223 .243 1.106 1.121l1.711 1.696q.32 .304 .445 .387 .082 .062 .211 .046l.11 .016q.082 0 .16-.031 .097-.082 .367-.328 .273-.25 .914-.871l2.609-2.61q2.383-2.398 3.086-3.101 .703-.707 .739-.786 .046-.097 .046-.273 0-.113-.007-.16-.008-.047-.039-.129-.051-.094-.157-.188-.101-.097-.207-.136-.101-.043-.238-.043-.137 0-.215 .031z"
+            fill="#ffffff"
+          />
+        </svg>
+        <div
+          data-pencil-name="启用文字"
+          class="text-[12px]/[normal] box-border absolute left-[54px] top-[113px] text-[#18313A] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-left [white-space:nowrap] [z-index:5]"
+        >
+          启用每日自动编制
+        </div>
+        <div
+          data-pencil-name="时间标签"
+          class="text-[10px]/[normal] box-border absolute left-[24px] top-[166px] text-[#71848A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [white-space:nowrap] [z-index:6]"
+        >
+          每日执行时间（北京时间）
+        </div>
+        <div
+          data-pencil-name="时间输入框"
+          class="box-border w-[180px] h-[42px] absolute left-[24px] top-[188px] bg-[#FFFFFF] [outline:1px_solid_#DDE7E8] [outline-offset:-0.5px] rounded-[6px] [z-index:7]"
+        >
+          <div
+            data-pencil-name="时间值"
+            class="text-[12px]/[normal] box-border absolute left-[14px] top-[14px] text-[#17354B] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-left [white-space:nowrap] [z-index:0]"
+          >
+            09:00
+          </div>
+        </div>
+        <div
+          data-pencil-name="提示底板"
+          class="box-border w-[692px] h-[58px] absolute left-[24px] top-[254px] bg-[#F8FAFB] [outline:1px_solid_#DDE7E8] [outline-offset:-0.5px] rounded-[6px] [z-index:8]"
+        ></div>
+        <div
+          data-pencil-name="定时说明2"
+          class="text-[10px]/[16px] box-border w-[640px] absolute left-[36px] top-[267px] text-[#71848A] font-['Noto_Sans_SC',system-ui,sans-serif] font-normal text-left [z-index:9]"
+        >
+          任务将整理近 48 小时可见资讯，由 LLM 按已配置 Prompt 生成当日唯一一份待发布日报。
+        </div>
+        <div
+          data-pencil-name="取消定时"
+          class="box-border w-[100px] h-[34px] absolute left-[470px] top-[328px] bg-[#FFFFFF] [outline:1px_solid_#DDE7E8] [outline-offset:-0.5px] rounded-[6px] [z-index:10]"
+        >
+          <svg
+            data-pencil-name="取消定时图标"
+            viewBox="0 0 14 14"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="chevron-right"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            class="box-border w-[14px] h-[14px] absolute left-[10px] top-[10px] overflow-visible [z-index:0]"
+          >
+            <path
+              d="M5.096 2.939q-.253 .086-.379 .308-.041 .086-.041 .253 0 .167 .041 .253 .044 .082 1.623 1.664l1.583 1.583-1.583 1.583q-1.579 1.582-1.623 1.668-.041 .082-.041 .235 0 .154 .034 .24 .038 .082 .133 .181 .099 .095 .181 .133 .086 .034 .24 .034 .154 0 .242-.048 .093-.051 1.904-1.862 1.815-1.815 1.863-1.904 .051-.093 .051-.26 0-.167-.044-.25-.041-.085-1.86-1.907l-1.442-1.428q-.335-.335-.461-.417-.099-.072-.199-.072h-.041q-.14 0-.181 .013z"
+              fill="#0b7f8a"
+            />
+          </svg>
+          <div
+            data-pencil-name="取消定时文字"
+            class="text-[10px]/[normal] box-border w-[60px] absolute left-[30px] top-[9px] text-[#18313A] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-center [z-index:1]"
+          >
+            取消
+          </div>
+        </div>
+        <div
+          data-pencil-name="保存定时"
+          class="box-border w-[136px] h-[34px] absolute left-[580px] top-[328px] bg-[#0B7F8A] rounded-[6px] [z-index:11]"
+        >
+          <svg
+            data-pencil-name="保存定时图标"
+            viewBox="0 0 14 14"
+            preserveAspectRatio="xMidYMid meet"
+            data-icon-name="check"
+            data-icon-set="lucide"
+            xmlns="http://www.w3.org/2000/svg"
+            class="box-border w-[14px] h-[14px] absolute left-[10px] top-[10px] overflow-visible [z-index:0]"
+          >
+            <path
+              d="M11.481 2.953q-.072 .014-.13 .058-.055 .041-3.076 3.066l-3.025 3.008-1.289-1.289q-1.288-1.285-1.38-1.326-.089-.044-.223-.044-.133 0-.232 .037-.096 .035-.188 .113-.089 .075-.133 .171-.028 .072-.034 .113-.007 .041-.007 .14v.041q-.014 .113 .041 .198 .071 .11 .365 .404 .195 .211 .968 .981l1.497 1.483q.28 .267 .389 .338 .072 .055 .185 .041l.096 .014q.071 0 .14-.027 .085-.072 .321-.287 .239-.219 .8-.763l2.283-2.283q2.085-2.099 2.7-2.714 .616-.618 .646-.687 .041-.085 .041-.239 0-.099-.006-.14-.007-.041-.035-.113-.044-.082-.136-.164-.089-.085-.182-.12-.088-.037-.208-.037-.12 0-.188 .027z"
+              fill="#ffffff"
+            />
+          </svg>
+          <div
+            data-pencil-name="保存定时文字"
+            class="text-[10px]/[normal] box-border w-[96px] absolute left-[30px] top-[9px] text-[#FFFFFF] font-['Noto_Sans_SC',system-ui,sans-serif] font-semibold text-center [z-index:1]"
+          >
+            保存定时任务
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

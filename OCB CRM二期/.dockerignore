@@ -1,0 +1,11 @@
+.git
+.DS_Store
+.pen
+*.pen
+*.md
+frontend/node_modules
+frontend/dist
+runtime
+tests
+__pycache__
+*.pyc

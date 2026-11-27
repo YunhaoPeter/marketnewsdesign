@@ -1,0 +1,176 @@
+.sysadmin-shell {
+  display: grid;
+  height: 100vh;
+  min-height: 0;
+  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-rows: 46px minmax(0, 1fr);
+  color: var(--navy-800);
+  background: #f1f5f6;
+}
+
+.sysadmin-topbar {
+  grid-column: 1 / -1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 0 14px 0 0;
+  color: #dce8ec;
+  background: var(--navy-950);
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.sysadmin-brand {
+  display: flex;
+  height: 100%;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.sysadmin-brand b { color: #698696; font-weight: 400; }
+.sysadmin-top-actions { display: flex; align-items: center; gap: 10px; }
+.sysadmin-back { min-height: 30px; color: #dce8ec; background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.1); }
+.sysadmin-back:hover { color: #fff; background: rgba(255,255,255,.1); }
+.sysadmin-user { display: flex; align-items: center; gap: 7px; }
+.sysadmin-user > span:last-child { display: flex; flex-direction: column; }
+.sysadmin-user b { color: #ecf3f4; font-size: 9px; font-weight: 500; }
+.sysadmin-user small { color: #8fa7b1; font-size: 8px; }
+.sysadmin-logout { display: flex; width: 30px; height: 30px; align-items: center; justify-content: center; padding: 0; color: #9eb2bb; background: transparent; border: 0; border-radius: 4px; }
+.sysadmin-logout:hover { color: #fff; background: rgba(255,255,255,.08); }
+
+.sysadmin-nav {
+  display: flex;
+  min-height: 0;
+  flex-direction: column;
+  gap: 3px;
+  padding: 22px 12px 14px;
+  background: #fff;
+  border-right: var(--border);
+}
+.sysadmin-nav-kicker { padding: 0 10px 9px; color: var(--slate-500); font-size: 8px; font-weight: 700; letter-spacing: .12em; }
+.sysadmin-nav button { display: flex; width: 100%; height: 39px; align-items: center; gap: 9px; padding: 0 10px; color: var(--slate-600); background: transparent; border: 0; border-radius: 5px; font-size: 10px; text-align: left; }
+.sysadmin-nav button:hover { color: var(--teal-700); background: var(--teal-50); }
+.sysadmin-nav-foot { display: flex; align-items: center; gap: 7px; margin-top: auto; padding: 12px 10px 0; color: var(--slate-600); border-top: var(--border); font-size: 8px; }
+.sysadmin-nav-foot i { width: 6px; height: 6px; border-radius: 50%; }
+.sysadmin-nav-foot i.ok { background: #4ba57f; box-shadow: 0 0 0 3px #e5f4eb; }
+.sysadmin-nav-foot i.bad { background: #b95648; box-shadow: 0 0 0 3px #fae9e5; }
+
+.sysadmin-main {
+  min-width: 0;
+  min-height: 0;
+  padding: 24px 28px 42px;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+.sysadmin-hero { display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; margin-bottom: 18px; }
+.sysadmin-hero h1 { color: var(--navy-800); font-size: 28px; font-weight: 600; line-height: 1.3; }
+.sysadmin-hero p { max-width: 760px; margin-top: 7px; color: var(--slate-600); font-size: 10px; line-height: 1.75; }
+.sysadmin-mode { display: flex; min-width: 230px; flex-direction: column; gap: 3px; padding: 13px 15px; background: #fff; border: var(--border); border-left: 3px solid var(--slate-300); border-radius: 5px; }
+.sysadmin-mode.remote { border-left-color: var(--teal-600); }
+.sysadmin-mode span { color: var(--slate-500); font-size: 8px; }
+.sysadmin-mode strong { color: var(--navy-800); font-size: 11px; }
+.sysadmin-mode small { color: var(--slate-500); font-size: 8px; }
+
+.sysadmin-notice { margin: 0 0 12px; padding: 11px 13px; border-radius: 5px; font-size: 9px; line-height: 1.7; white-space: pre-wrap; }
+.sysadmin-notice.error, .sysadmin-test-error { color: var(--red-700); background: var(--red-100); border: 1px solid #f1cbc5; }
+.sysadmin-notice.success { color: var(--green-700); background: var(--green-100); border: 1px solid #cce7d7; font-family: inherit; }
+.sysadmin-panel { margin-bottom: 13px; overflow: hidden; background: #fff; border: var(--border); border-radius: 7px; box-shadow: 0 1px 2px rgba(16,38,54,.03); scroll-margin-top: 14px; }
+.sysadmin-panel > header { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding: 14px 16px; border-bottom: var(--border); }
+.sysadmin-panel > header > div { display: flex; align-items: flex-start; gap: 9px; color: var(--teal-700); }
+.sysadmin-panel > header > div > span { display: flex; flex-direction: column; gap: 3px; }
+.sysadmin-panel > header strong { color: var(--navy-800); font-size: 12px; font-weight: 600; }
+.sysadmin-panel > header small { color: var(--slate-500); font-size: 8px; }
+.sysadmin-panel > form > footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; border-top: var(--border); }
+.sysadmin-panel > form > footer > span { color: var(--slate-500); font-size: 8px; }
+.sysadmin-panel > form > footer > div { display: flex; gap: 7px; }
+
+.sysadmin-mode-picker { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 9px; padding: 14px 16px; border-bottom: var(--border); }
+.sysadmin-mode-picker button { display: grid; grid-template-columns: 32px minmax(0,1fr) 18px; align-items: center; gap: 9px; min-height: 66px; padding: 11px; color: var(--slate-600); background: #f8fafb; border: var(--border); border-radius: 6px; text-align: left; }
+.sysadmin-mode-picker button.active { color: var(--teal-700); background: var(--teal-50); border-color: #9bcbca; }
+.sysadmin-mode-picker button > span { display: flex; flex-direction: column; gap: 3px; }
+.sysadmin-mode-picker b { color: var(--navy-800); font-size: 10px; }
+.sysadmin-mode-picker small { color: var(--slate-500); font-size: 8px; line-height: 1.4; }
+.sysadmin-mode-picker button > svg:last-child { opacity: 0; }
+.sysadmin-mode-picker button.active > svg:last-child { opacity: 1; }
+.sysadmin-form-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px 14px; padding: 15px 16px; }
+.sysadmin-form-grid .full { grid-column: 1 / -1; }
+.sysadmin-form-grid label small { color: var(--slate-500); font-size: 8px; line-height: 1.45; }
+.sysadmin-input-action { display: flex; align-items: center; gap: 6px; }
+.sysadmin-input-action input { min-width: 0; flex: 1; }
+.sysadmin-input-action button { flex: 0 0 auto; padding: 0; color: var(--red-700); background: transparent; border: 0; font-size: 8px; }
+
+.sysadmin-chat-test { padding: 14px 16px 16px; }
+.sysadmin-chat-input { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: end; gap: 9px; }
+.sysadmin-chat-input textarea { min-height: 72px; }
+.sysadmin-chat-input .btn { height: 36px; }
+.spin { animation: spin .8s linear infinite; }
+.sysadmin-processing { display: flex; align-items: center; gap: 8px; padding: 12px 0 0; color: var(--slate-600); font-size: 9px; }
+.sysadmin-processing .spinner { width: 14px; height: 14px; }
+.sysadmin-test-error { margin-top: 10px; padding: 10px 12px; border-radius: 5px; font-size: 9px; }
+.sysadmin-answer { margin-top: 12px; padding: 14px; background: #f8fafb; border: var(--border); border-radius: 6px; }
+.sysadmin-answer-meta { display: flex; align-items: center; gap: 8px; color: var(--slate-500); font-size: 8px; }
+.sysadmin-answer > p { margin-top: 10px; color: var(--slate-700); font-size: 10px; line-height: 1.9; white-space: pre-wrap; }
+.sysadmin-answer > small { display: block; margin-top: 8px; color: var(--amber-700); font-size: 8px; line-height: 1.6; }
+.sysadmin-trace { display: flex; gap: 5px; flex-wrap: wrap; margin-top: 10px; }
+.sysadmin-trace span { display: inline-flex; align-items: center; gap: 5px; padding: 4px 6px; color: var(--teal-700); background: var(--teal-100); border-radius: 3px; font-family: monospace; font-size: 7px; }
+.sysadmin-trace b { color: var(--slate-600); font-family: inherit; font-weight: 500; }
+.sysadmin-citations { display: flex; flex-direction: column; gap: 4px; margin-top: 11px; padding-top: 9px; border-top: var(--border); }
+.sysadmin-citations a { display: grid; grid-template-columns: 95px minmax(0,1fr) 14px; align-items: center; gap: 7px; color: var(--slate-600); font-size: 8px; text-decoration: none; }
+.sysadmin-citations a:hover { color: var(--teal-700); }
+.sysadmin-citations a > span:first-child { color: var(--teal-700); font-family: monospace; }
+
+.sysadmin-bottom-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 13px; }
+.sysadmin-status-list { display: flex; flex-direction: column; }
+.sysadmin-status-list > div { display: flex; justify-content: space-between; gap: 10px; padding: 10px 15px; color: var(--slate-600); border-bottom: var(--border); font-size: 8px; }
+.sysadmin-status-list > div:last-child { border-bottom: 0; }
+.sysadmin-status-list b { color: var(--slate-600); font-weight: 500; }
+.sysadmin-status-list b.ok { color: var(--green-700); }
+.sysadmin-status-list b.bad { color: var(--red-700); }
+.sysadmin-tool-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px; padding: 12px 14px; }
+.sysadmin-tool-list code { padding: 7px 8px; color: var(--teal-700); background: var(--teal-50); border-radius: 4px; font-size: 7px; }
+
+.sysadmin-log-table { overflow: auto; }
+.sysadmin-log-row { display: grid; grid-template-columns: 135px 175px minmax(240px,1.6fr) 52px 65px 65px; gap: 9px; min-width: 780px; padding: 9px 13px; color: var(--slate-600); border-bottom: var(--border); font-size: 8px; }
+.sysadmin-log-row:last-child { border-bottom: 0; }
+.sysadmin-log-head { color: var(--slate-500); background: #f8fafb; }
+.sysadmin-log-row span:not(.log-ok):not(.log-error) { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sysadmin-log-row code { color: var(--teal-700); font-size: 7px; }
+.log-ok { color: var(--green-700); }
+.log-error { color: var(--red-700); }
+.sysadmin-empty { padding: 30px; color: var(--slate-500); text-align: center; font-size: 9px; }
+.sysadmin-loading, .sysadmin-denied { display: flex; min-height: 100vh; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: var(--slate-600); background: #f1f5f6; }
+.sysadmin-denied h1 { color: var(--navy-800); font-size: 20px; }
+.sysadmin-denied p { font-size: 10px; }
+
+@media (max-width: 1050px) {
+  .sysadmin-shell { grid-template-columns: 64px minmax(0,1fr); }
+  .sysadmin-brand > span:last-child, .sysadmin-nav-kicker, .sysadmin-nav button span, .sysadmin-nav-foot span, .sysadmin-user > span:last-child { display: none; }
+  .sysadmin-nav { align-items: center; padding-right: 8px; padding-left: 8px; }
+  .sysadmin-nav button { width: 42px; justify-content: center; padding: 0; }
+  .sysadmin-bottom-grid { grid-template-columns: minmax(0,1fr); }
+}
+
+@media (max-width: 720px) {
+  .sysadmin-shell { display: block; height: auto; min-height: 100vh; padding-top: 46px; }
+  .sysadmin-topbar { position: fixed; inset: 0 0 auto 0; z-index: 20; }
+  .sysadmin-brand { padding-left: 10px; }
+  .sysadmin-brand > span:last-child { display: inline; font-size: 9px; }
+  .sysadmin-back { display: none; }
+  .sysadmin-nav { position: fixed; right: 0; bottom: 0; left: 0; z-index: 20; display: flex; height: 55px; flex-direction: row; justify-content: space-around; padding: 5px; border-top: var(--border); border-right: 0; }
+  .sysadmin-nav button { width: 45px; height: 44px; flex-direction: column; gap: 2px; font-size: 7px; }
+  .sysadmin-nav button span { display: inline; }
+  .sysadmin-nav-foot { display: none; }
+  .sysadmin-main { padding: 17px 12px 76px; overflow: visible; }
+  .sysadmin-hero { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .sysadmin-hero h1 { font-size: 23px; }
+  .sysadmin-mode { width: 100%; }
+  .sysadmin-mode-picker, .sysadmin-form-grid, .sysadmin-chat-input { grid-template-columns: minmax(0,1fr); }
+  .sysadmin-form-grid .full { grid-column: auto; }
+  .sysadmin-chat-input .btn { width: 100%; }
+  .sysadmin-top-actions { gap: 5px; }
+  .sysadmin-user { display: none; }
+  .sysadmin-tool-list { grid-template-columns: minmax(0,1fr); }
+}

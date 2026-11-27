@@ -1,0 +1,3 @@
+标签名称,标签编码,关键词与别名,匹配方式,标签匹配规则,排除条件,排序,状态
+测试标签A,TEST-TAG-A,"测试A,Test A",hybrid,测试标签 A 的匹配规则,,1,active
+测试标签B,TEST-TAG-B,"测试B,Test B",keyword,测试标签 B 的匹配规则,,2,active

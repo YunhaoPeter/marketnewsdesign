@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>V4 最新原型页面索引</title>
+  <style>
+    :root {
+      --navy:#0e2a3b;
+      --teal:#0b7f8a;
+      --ink:#18313a;
+      --muted:#71848a;
+      --line:#dce7e8;
+      --paper:#f3f7f8;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:"Noto Sans SC","Microsoft YaHei",sans-serif; }
+    main { width:min(1180px,calc(100% - 48px)); margin:0 auto; padding:56px 0 72px; }
+    header { margin-bottom:34px; padding:32px 36px; border-radius:12px; background:var(--navy); color:#fff; }
+    h1 { margin:0 0 10px; font-size:32px; }
+    header p { margin:0; color:#c7d7db; line-height:1.7; }
+    section { margin-top:28px; }
+    h2 { margin:0 0 12px; color:var(--navy); font-size:18px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:12px; }
+    a { display:block; min-height:76px; padding:16px 18px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--ink); text-decoration:none; transition:border-color .15s ease,transform .15s ease; }
+    a:hover { border-color:var(--teal); transform:translateY(-1px); }
+    strong { display:block; margin-bottom:5px; font-size:14px; }
+    small { color:var(--muted); font-size:12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>V4 最新原型页面索引</h1>
+      <p>2026-11-27 最新导出。包含首页最新日报弹窗、日报时间筛选、Prompt 规则、定时任务和重新生成等页面与交互状态。</p>
+    </header>
+    <section>
+      <h2>总览与市场资讯</h2>
+      <div class="grid">
+        <a href="00-overview.html"><strong>V4 00 原型页面总览</strong><small>页面和交互覆盖说明</small></a>
+        <a href="01A-market-overview.html"><strong>V4 01A 市场资讯 · 全球分布</strong><small>首页首屏</small></a>
+        <a href="01B-analysis-board.html"><strong>V4 01B 市场资讯 · 分析看板</strong><small>板块、企业与类型统计</small></a>
+        <a href="01C-market-home-scrolled.html"><strong>V4 01C 市场资讯 · 首页滚动到底部</strong><small>最新资讯、排行和热点标签</small></a>
+        <a href="01D-home-latest-report.html"><strong>V4 01D 首页 · 最新日报弹窗</strong><small>点击首页日报直接弹窗阅读</small></a>
+      </div>
+    </section>
+    <section>
+      <h2>资讯清单、收藏与内部资讯</h2>
+      <div class="grid">
+        <a href="02A-news-list.html"><strong>V4 02A 资讯清单</strong><small>列表与组合筛选</small></a>
+        <a href="02B-news-filter-dropdown.html"><strong>V4 02B 资讯清单 · 筛选下拉</strong><small>筛选器展开与自动收起</small></a>
+        <a href="02C-news-detail.html"><strong>V4 02C 资讯详情与收藏</strong><small>资讯详情弹窗</small></a>
+        <a href="03-favorites.html"><strong>V4 03 我的收藏</strong><small>收藏列表与取消收藏</small></a>
+        <a href="04A-internal-news-list.html"><strong>V4 04A 内部资讯清单</strong><small>内部文件列表</small></a>
+        <a href="04B-internal-news-editor.html"><strong>V4 04B 内部资讯预览编辑</strong><small>摘要、正文和标签编辑</small></a>
+        <a href="04C-internal-tag-picker.html"><strong>V4 04C 内部资讯 · 标签选择</strong><small>分类标签搜索弹窗</small></a>
+      </div>
+    </section>
+    <section>
+      <h2>市场动态日报</h2>
+      <div class="grid">
+        <a href="05A-daily-report-list.html"><strong>V4 05A 市场动态日报清单</strong><small>默认本周的时间筛选</small></a>
+        <a href="05B-daily-report-prompt.html"><strong>V4 05B 配置日报规则与 Prompt</strong><small>标题、总结、优先级和输出契约</small></a>
+        <a href="05C-daily-report-editor.html"><strong>V4 05C 日报编辑器</strong><small>编辑、选稿与重新生成</small></a>
+        <a href="05D-daily-report-picker.html"><strong>V4 05D 日报板块选稿</strong><small>标题、内容、编号和日期筛选</small></a>
+        <a href="05E-daily-report-read.html"><strong>V4 05E 已发布日报阅读</strong><small>日报阅读与评论</small></a>
+        <a href="05F-daily-report-schedule.html"><strong>V4 05F 配置定时任务</strong><small>北京时间每日执行</small></a>
+        <a href="05G-daily-report-exists.html"><strong>V4 05G 当日日报已存在</strong><small>重复生成拦截与编辑跳转</small></a>
+      </div>
+    </section>
+    <section>
+      <h2>管理与权限</h2>
+      <div class="grid">
+        <a href="06A-news-admin.html"><strong>V4 06A 资讯管理</strong><small>查询、导入与状态管理</small></a>
+        <a href="06B-batch-unpublish.html"><strong>V4 06B 批量下架确认</strong><small>下架原因与确认</small></a>
+        <a href="07A-tag-rules.html"><strong>V4 07A 标签规则</strong><small>标签大类与匹配规则</small></a>
+        <a href="07B-tag-create.html"><strong>V4 07B 新增标签</strong><small>标签创建弹窗</small></a>
+        <a href="08-system-admin.html"><strong>V4 08 系统管理</strong><small>AI 模型配置与运行状态</small></a>
+        <a href="09A-business-login.html"><strong>V4 09A 业务系统登录</strong><small>资讯平台登录</small></a>
+        <a href="09B-system-login.html"><strong>V4 09B 系统后台登录</strong><small>系统管理后台登录</small></a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

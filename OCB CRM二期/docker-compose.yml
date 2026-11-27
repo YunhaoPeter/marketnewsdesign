@@ -1,0 +1,23 @@
+services:
+  app:
+    image: ocb-market-intel-demo:1.0.0
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ocb-market-intel-app
+    environment:
+      DATABASE_PATH: /app/runtime/app.db
+      SESSION_COOKIE_SECURE: "false"
+      DEMO_MODE: "true"
+    ports:
+      - "127.0.0.1:8080:8080"
+    volumes:
+      - ./runtime:/app/runtime
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8080/api/health"]
+      interval: 10s
+      timeout: 4s
+      retries: 12
+      start_period: 15s
+    restart: unless-stopped
+

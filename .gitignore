@@ -1,0 +1,33 @@
+# Python
+**/.venv/
+**/__pycache__/
+**/*.pyc
+
+# Frontend dependencies and generated build output
+**/node_modules/
+**/dist/
+**/*.tsbuildinfo
+
+# Local runtime data, logs, uploaded files and database backups
+OCB CRM二期/runtime/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+**/*.log
+
+# Secrets and local environment
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local deployment and packaging artifacts
+**/*.tgz
+**/*.zip
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
